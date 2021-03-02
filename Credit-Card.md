@@ -1,5 +1,5 @@
-- [Simple Credit Card](#simple-credit-card)
-- [Credit Card Components](#credit-card-components)
+- [Credit Card](#credit-card)
+- [Mollie Components](#mollie-components)
 
 The credit card is probably one of the easiest and most commonly used payment methods.
 Using this payment method doesn't require a lot of configuration.
