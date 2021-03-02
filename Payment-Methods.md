@@ -31,11 +31,11 @@ In the `Payment Method Configuration` section, you can select from the `Method` 
 
 ![image](https://user-images.githubusercontent.com/20204230/109657547-e511e280-7b65-11eb-9719-eb760f359738.png)
 
-OROCommerce Payment Configuration - User guide
+OroCommerce Payment Configuration - User guide
 
 https://doc.oroinc.com/user/concept-guides/payment-configuration/#user-guide-payment
 
-OROCommerce Expression Language for Shipping and Payment Rules - User guide
+OroCommerce Expression Language for Shipping and Payment Rules - User guide
 
 https://doc.oroinc.com/user/back-office/system/shipping-rules/expression-lang/#payment-shipping-expression-lang
 
