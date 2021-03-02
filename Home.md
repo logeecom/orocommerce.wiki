@@ -23,6 +23,7 @@ Here we will guide you through the need to knows about the Mollie OroCommerce in
 ## Other Features
 - [Payment Link](Payment-Link)
 - [Refunds](Refunds)
+- [Shipments](Shipments)
 - [Notification hub](Notification-hub)
 
 ## Developer Guide
