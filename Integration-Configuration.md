@@ -43,7 +43,7 @@ All payment methods have these configuration properties.
 | Description | - | Define a description text for this payment method that will be used on checkout. |
 | Image | Default image imported from Mollie | Upload an image that will be used as a payment method image on checkout.|
 | Surcharge | - | Specify the extra cost for the payment made with this method in the default currency. If the field is empty, no additional payment costs will be charged to customers. |
-| Method | Payment API | Specify either the Payment API or the Order API Platform for handling the transactions. |
+| Method | Payment API | Specify either the Payment API or the Order API Platform for handling the transactions. Klarna payment methods only support Order API. |
 
 ### Credit Card
 
