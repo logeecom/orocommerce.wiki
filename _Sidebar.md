@@ -22,6 +22,7 @@ Mollie Integration
 ## Other Features
 - [Payment Link](Payment-Link)
 - [Refunds](Refunds)
+- [Shipments](Shipments)
 - [Notification hub](Notification-hub)
 
 ## Developer Guide
