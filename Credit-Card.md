@@ -18,7 +18,7 @@ Use this as a simple plug-and-play solution to provide credit card payments.
 
 If you don't want to redirect your customer to an external page to enter the credit card data, you can also show that option directly in your shop.
 
-Enable the "Credit Card Components" in the Mollie plugin configuration and clear your caches.
+Enable the "Mollie Components" in the credit card payment method configuration and clear shop caches.
 
 Now the payment selection page during the checkout process will show a form to enter data when a credit card is selected.
 
