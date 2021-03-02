@@ -25,15 +25,17 @@ not all required payment methods are unlocked in Mollie.
 
 In the `Payment Method Configuration` section, you can select from the `Method` drop-down all active Mollie payment methods (along with the default OroCommerce payment methods).
 
-![image2019-8-19_13-0-16](https://user-images.githubusercontent.com/6854736/109285148-fe8ef380-7820-11eb-8fcf-14e4d5c1dd47.png)
+![image](https://user-images.githubusercontent.com/20204230/109657356-b562da80-7b65-11eb-8755-4c0a67167994.png)
 
 **Step 3:** The created rule will be listed with the other payment rules.
 
-![mollie-fill-payment-method-view](https://user-images.githubusercontent.com/6854736/109283815-7d832c80-781f-11eb-8850-733368c1a55d.png)
+![image](https://user-images.githubusercontent.com/20204230/109657547-e511e280-7b65-11eb-9719-eb760f359738.png)
 
-OROCommerce® Payment Configuration
+OROCommerce Payment Configuration - User guide
+
 https://doc.oroinc.com/user/concept-guides/payment-configuration/#user-guide-payment
 
-OROCommerce® Expression Language for Shipping and Payment Rules:
+OROCommerce Expression Language for Shipping and Payment Rules - User guide
+
 https://doc.oroinc.com/user/back-office/system/shipping-rules/expression-lang/#payment-shipping-expression-lang
 
