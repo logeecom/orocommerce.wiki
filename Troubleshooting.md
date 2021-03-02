@@ -10,14 +10,14 @@
 
 Whenever you are experiencing some difficulties or troubles with the installation and/or configuration of the Mollie Payment module for OroCommerce you can check the following points to make sure the configuration is right.
 
- 1. **Perform an API Check**
+ 1. Perform an API Check
  Use the `Verify token` button to check if the API Key is valid. You can find the `Verify token` button in the configuration `Authorization` section located in `System` » `Manage Integrations` » `Mollie`.
- 2. **Check if you enabled the payment methods in the OroCommerce `System` » `Payment Rules` configuration**
- 3. **Check if you enabled the payment methods in your [Mollie Dashboard](https://www.mollie.com/dashboard/)**
+ 2. Check if you enabled the payment methods in the OroCommerce `System` » `Payment Rules` configuration
+ 3. Check if you enabled the payment methods in your [Mollie Dashboard](https://www.mollie.com/dashboard/)
 The payment methods are disabled by default in your account so you firstly need to activate the payment methods that you want to implement in your [Mollie Dashboard](https://www.mollie.com/dashboard/).
- 4. **Check if the order amount min and/or max value is fulfilled**
- 5. **Check if there is any information in the Notifications section `System` » `Manage Integrations` » `Mollie` » `Notifications`**
- 6. **Check if there is any information in the logs.**
+ 4. Check if the order amount min and/or max value is fulfilled
+ 5. Check if there is any information in the Notifications section `System` » `Manage Integrations` » `Mollie` » `Notifications`
+ 6. Check if there is any information in the logs.**
 
 ## Logs
 
