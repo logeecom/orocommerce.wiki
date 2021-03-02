@@ -1,7 +1,7 @@
-- [Mollie Account](#1-mollie-account)
-- [Install Module](#2-install-module)
-- [Authorization with Mollie](#3-authorization-with-mollie)
-- [Finalizing Steps](#4-finalizing-steps)
+1. [Mollie Account](#1-mollie-account)
+2. [Install Module](#2-install-module)
+3. [Authorization with Mollie](#3-authorization-with-mollie)
+4. [Finalizing Steps](#4-finalizing-steps)
 
 ## 1. Mollie Account
 First, you need your own Mollie Account. If you don't have an account already, please go to [Mollie signup page](https://www.mollie.com/signup/) and create a new account.
