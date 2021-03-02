@@ -77,10 +77,10 @@ By clicking on the `Verify token` button, access token and permissions will be v
 
 Under the `Authorization` tab, the organization API token and mode can be changed.
 
-![mollie-configuration](https://user-images.githubusercontent.com/6854736/109178788-84f7f680-7789-11eb-9ecf-cb10f936278f.png)
+![image](https://user-images.githubusercontent.com/20204230/109659315-da584d00-7b67-11eb-9bb3-2d21d4df035e.png)
 
 Under the `Website profile` tab, the Mollie website profile can be selected.
 
-![mollie-website-profile](https://user-images.githubusercontent.com/6854736/109178941-ae188700-7789-11eb-8d69-397fc58116c8.png)
+![image](https://user-images.githubusercontent.com/20204230/109659395-ee03b380-7b67-11eb-9349-60ea2c89bc6b.png)
 
 
