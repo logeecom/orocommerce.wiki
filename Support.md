@@ -1,12 +1,11 @@
 If you need any help with anything in the Mollie plugin or want to request a new feature, don't hesitate to contact us.
 We're always happy to help :)
 
+You can contact us in one of the following ways:
 
-#### International Customers
-International customers are requested to use: [info@mollie.com](mailto:info@mollie.com)
-
-https://help.mollie.com/hc/en-us
-
+* [Mollie support](https://help.mollie.com/hc/en-us)
+* E-mail [info@mollie.com](mailto:info@mollie.com)
+* [Github issue](https://github.com/mollie/orocommerce/issues)
 
 <hr />
 
