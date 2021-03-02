@@ -6,7 +6,7 @@ Mollie Integration
 [**HOME**](Home)
 
 ## Installation
-- [Installation](Installation)
+- [Installation and setup](Installation-and-setup)
 
 ## Configuration
 - [Integration Configuration](Integration-Configuration)
