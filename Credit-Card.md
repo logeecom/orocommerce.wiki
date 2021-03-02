@@ -22,7 +22,7 @@ Enable the "Credit Card Components" in the Mollie plugin configuration and clear
 
 Now the payment selection page during the checkout process will show a form to enter data when a credit card is selected.
 
-![image](https://user-images.githubusercontent.com/20204230/109658074-81d48000-7b66-11eb-817b-606534747c1a.png)
+![image](https://user-images.githubusercontent.com/20204230/109658829-51d9ac80-7b67-11eb-8806-b76bc9dd00d9.png)
 
 Validation will happen immediately when the customer tries to submit the credit card payment method.
 
