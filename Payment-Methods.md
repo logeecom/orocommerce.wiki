@@ -21,7 +21,7 @@ not all required payment methods are unlocked in Mollie.
 * Website(s) that the payment rule should apply to. Please note that the application of payment rules to websites is only available for Enterprise customers.
 * Payment rule applied when the billing address matches the provided destination(s) during the customer checkout process.
 
-![image2019-8-19_11-35-4](https://user-images.githubusercontent.com/6854736/109285003-d0111880-7820-11eb-8d94-c8025d47e32f.png)
+![image](https://user-images.githubusercontent.com/20204230/109657205-85b3d280-7b65-11eb-9206-57b30d4bebda.png)
 
 In the `Payment Method Configuration` section, you can select from the `Method` drop-down all active Mollie payment methods (along with the default OroCommerce payment methods).
 
