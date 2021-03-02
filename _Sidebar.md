@@ -22,6 +22,7 @@ Mollie Integration
 ## Other Features
 - [Payment Link](Payment-Link)
 - [Refunds](Refunds)
+- [Notification hub](Notification-hub)
 
 ## Developer Guide
 - [Testing webhooks during development](Testing-webhooks-during-development)
