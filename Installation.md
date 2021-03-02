@@ -33,7 +33,7 @@ If your server doesn’t have the composer install, you can easily install it by
 `php bin/console cache:clear --env=prod`
 
 
-## 3. Authentication with Mollie
+## 3. Authorization with Mollie
 
 **Step 1:** Please click on the `System` tab on the OROCommerce dashboard.
 
