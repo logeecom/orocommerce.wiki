@@ -2,12 +2,10 @@ If you need any help with anything in the Mollie plugin or want to request a new
 We're always happy to help :)
 
 
-#### Germany Customers
-German customers should use: [meinsupport@mollie.com](mailto:meinsupport@mollie.com)
-
-
 #### International Customers
 International customers are requested to use: [info@mollie.com](mailto:info@mollie.com)
+
+https://help.mollie.com/hc/en-us
 
 
 <hr />
