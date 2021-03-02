@@ -2,7 +2,7 @@
 - [Set up a Payment Method](#set-up-a-payment-method)
 
 ## What Payment Methods are available?
-The integration will create payment methods for all methods that are allowed and enabled in your Mollie account.
+The integration will create payment methods for all methods that available (both enabled and disabled) in your Mollie account.
 
 This means you need to assign the correct "Organization API Token" and an "Environment" setting in the integration before importing payment methods.
 
