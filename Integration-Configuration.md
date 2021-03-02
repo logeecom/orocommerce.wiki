@@ -24,7 +24,7 @@ communication from and to Mollie works correctly.
 
 | Configuration | Default | Description |
 | --- | --- | --- |
-| Organization API Token | - | This is the API token that is used for connecting to Mollie API. Use organization access tokens for access to the more advanced organization-level endpoints of the Mollie API. Please be sure to keep these tokens private.  |
+| Organization API Token | - | This is the API token that is used for connecting to Mollie API. Use organization access tokens for access to the more advanced organization-level endpoints of the Mollie API. Please be sure to keep these tokens private. You can create new organization token [on this link.](https://www.mollie.com/dashboard/developers/organization-access-tokens/create) |
 | Environment | Live Mode | Choose either Live Mode or Test Mode. If Test Mode is selected, all payment methods will be shown in your shop and payments will be processed in the Mollie sandbox/testing environment. If Live Mode is selected, your integration is in production mode and handles real payments. |
 
 ## Website Profile
