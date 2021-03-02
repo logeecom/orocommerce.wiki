@@ -1,0 +1,33 @@
+[<img src="https://raw.githubusercontent.com/wiki/mollie/Shopware/ext/logo.png">]()
+
+Mollie Integration
+=====================
+
+[**HOME**](Home)
+
+## Installation
+- [Installation](Installation)
+
+## Configuration
+- [Integration Configuration](Integration-Configuration)
+- [Payment Methods](Payment-Methods)
+- [Webhooks](Webhooks)
+
+## Payment Methods
+- [Supported Mollie Payment Methods](Supported-Mollie-Payment-Methods)
+- [Apple Pay](Apple-Pay)
+- [Credit Card](Credit-Card)
+- [iDeal\\Gift card\\KBC](iDeal%5CGift-card%5CKBC)
+
+## Other Features
+- [Payment Link](Payment-Link)
+- [Refunds](Refunds)
+
+## Developer Guide
+- [Testing webhooks during development](Testing-webhooks-during-development)
+- [Support Endpoint](Support-Endpoint)
+- [Development instructions](Development-instructions)
+
+## Help
+- [Troubleshooting](Troubleshooting)
+- [Support](Support)
