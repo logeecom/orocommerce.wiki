@@ -3,6 +3,8 @@
     - [Log files grow too fast](#log-files-grow-too-fast)
 - [Payment Methods](#payment-Methods)
     - [Method does not exist in OroCommerce](#method-does-not-exist-in-orocommerce)
+- [Orders](#orders)
+    - [Order status is not updated](#order-status-is-not-updated-in-my-webshop)
 
 ## General guidelines
 
@@ -38,3 +40,15 @@ If one or all payment methods do not exist in OroCommerce, please verify the fol
 
 * Is your payment method unlocked and enabled in the Mollie Dashboard?
 * Try to change the organization API token or the environment in the integration configuration and reinstall the integration. This should automatically fetch available payment methods from your Mollie account and create them in OroCommerce.
+
+## Orders
+
+### Order status is not updated in my webshop
+
+Mollie sends a message to your website when the payment or order status changes. When the status is not updating, it is possible that Mollie was unable to reach your website or that your website was unable to process the status.
+
+To find out the reason your status hasn't been updated try the following steps:
+
+* Check if the webhook call was successful by looking up the transaction in your Mollie Dashboard and checking the history (on the right of the screen).
+* Check whether you have copied and entered the correct API key in your webshop.
+* Check whether your website is running in maintenance mode. Mollie cannot access your website when it is running in maintenance mode.
