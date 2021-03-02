@@ -6,8 +6,36 @@
 First, you need your own Mollie Account. If you don't have an account already, please go to [Mollie signup page](https://www.mollie.com/signup/) and create a new account.
 
 ## 2. Install Module
+OROCommerce uses the Composer to manage the module package and the library. Composer is a dependency manager for PHP. Composer declares the libraries your project depends on and it will manage (install/update) them for you.
 
-**Step 1:** Please click on the `System` tab on the OROCommerce® dashboard.
+`composer –v`
+
+If your server doesn’t have the composer install, you can easily install it by the following [this instruction](https://getcomposer.org/doc/00-intro.md#installation-linux-unix-osx).
+
+**Step 1:** Run your SSH Console to connect to your OROCommerce store.
+
+**Step 2:** Locate the root of your OROCommerce store.
+
+**Step 3:** Install the extension’s Composer package using the Composer require command:
+
+`composer require mollie/orocommerce:<extension-version> --prefer-dist --update-no-dev`
+
+**Step 4:** Next, remove the old cache by executing command:
+
+`composer rm -rf var/cache/prod`
+
+**Step 5:** When you are finished with adding new packages, use the oro:platform: update command to make the application aware of the newly installed extension:
+
+`php bin/console oro:platform:update --env=prod --force`
+
+**Step 6:** Finally, make sure to properly clean the OroCommerce cache:
+
+`php bin/console cache:clear --env=prod`
+
+
+## 3. Authentication with Mollie
+
+**Step 1:** Please click on the `System` tab on the OROCommerce dashboard.
 
 **Step 2:** In the menu list, click on the `Manage Integrations` tab.
 
@@ -44,7 +72,7 @@ By clicking on the `Verify token` button, access token and permissions will be v
 
 **Step 7:** To manage the integration, please click on the specific Mollie integration in the data grid. Integration dashboard will be displayed.
 
-## 3. Finalizing Steps
+## 4. Finalizing Steps
 
 Under the `Authorization` tab, the organization API token and mode can be changed.
 
