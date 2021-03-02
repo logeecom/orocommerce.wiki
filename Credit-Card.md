@@ -6,9 +6,9 @@ Using this payment method doesn't require a lot of configuration.
 
 Still, it's possible to use it in 2 different ways.
 
-### Simple Credit Card
+### Credit Card
 
-If you do not have enabled the "Credit Card Components", Mollie will automatically redirect the customer to the external Mollie payment page, where that customer will enter the credit card data.
+If you do not have enabled the "Mollie Components", Mollie will automatically redirect the customer to the external Mollie payment page, where that customer will enter the credit card data.
 
 The shop does not know anything about the data.
 
