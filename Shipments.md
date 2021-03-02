@@ -1,0 +1,1 @@
+OroCommerce natively supports only full order shipment, which means that partial shipments are not possible. Whenever a shipment is created in the shop admin, the integration will create a shipment for the whole Mollie order.
