@@ -7,12 +7,14 @@
 In order to install plugin for development copy whole content of a Mollie folder to a  oro shop src folder and then
  run migration script and cache clear an static content deployment with following commands:
  
-    php bin/console cache:clear
-    bin/console oro:migration:load --bundles="MolliePaymentBundle"
-    php bin/console oro:entity-extend:update-config
-    php bin/console oro:entity-extend:update-schema
-    php bin/console oro:entity-extend:cache:warmup
-    php bin/console oro:assets:install  --symlink    
+php bin/console cache:clear --env=dev && 
+php bin/console oro:migration:load --bundles="MolliePaymentBundle" --force --env=dev &&
+php bin/console oro:migration:data:load --env=dev &&
+php bin/console oro:entity-extend:update-config --env=dev && 
+php bin/console oro:entity-extend:update-schema --env=dev && 
+php bin/console oro:entity-extend:cache:warmup --env=dev && 
+php bin/console oro:assets:install  --symlink --env=dev && 
+php bin/console oro:translation:load --env=dev  
    
 If OroCommerce shop is installed in production mode use `--env=prod` flag for previous commands.
    
