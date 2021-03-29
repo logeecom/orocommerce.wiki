@@ -23,6 +23,7 @@ Mollie Integration
 - [Payment Link](Payment-Link)
 - [Refunds](Refunds)
 - [Shipments](Shipments)
+- [Voucher payment method](Voucher)
 - [Notification hub](Notification-hub)
 
 ## Developer Guide
