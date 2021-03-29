@@ -17,13 +17,13 @@ Mollie Integration
 - [Supported Mollie Payment Methods](Supported-Mollie-Payment-Methods)
 - [Apple Pay](Apple-Pay)
 - [Credit Card](Credit-Card)
+- [Voucher](Voucher)
 - [iDeal\\Gift card\\KBC](iDeal%5CGift-card%5CKBC)
 
 ## Other Features
 - [Payment Link](Payment-Link)
 - [Refunds](Refunds)
 - [Shipments](Shipments)
-- [Voucher payment method](Voucher)
 - [Notification hub](Notification-hub)
 
 ## Developer Guide
