@@ -13,6 +13,7 @@ Here we will guide you through the details of the Mollie OroCommerce integration
 ## Payment Methods
 - [Supported Mollie Payment Methods](Supported-Mollie-Payment-Methods)
 - [Apple Pay](Apple-Pay)
+- [Voucher](Voucher)
 - [Credit Card](Credit-Card)
 - [iDeal\\Gift card\\KBC](iDeal%5CGift-card%5CKBC)
 
