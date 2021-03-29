@@ -44,6 +44,8 @@ All payment methods have these configuration properties.
 | Image | Default image imported from Mollie | Upload an image that will be used as a payment method image on checkout.|
 | Surcharge | - | Specify the extra cost for the payment made with this method in the default currency. If the field is empty, no additional payment costs will be charged to customers. |
 | Method | Payment API | Specify either the Payment API or the Order API Platform for handling the transactions. Klarna payment methods only support Order API. |
+| Days To Expire | 28 | It is available only when Order API is used. Specify how many days before orders for this method becomes expired. Leave empty to use default expiration (28 days) |
+| Transaction Description | - | It is available only when Payment API is used. The description to be used for payment transaction. These variables are available: {orderNumber}, {storeName}, {customerFirstname}, {customerLastname}, {customerCompany}, and {cartNumber}. |
 
 ### Credit Card
 
@@ -60,3 +62,8 @@ These payment methods have the following configuration property in addition to a
 | Configuration | Default | Description |
 | --- | --- | --- |
 | Issuer List Style | List with images | Whether the payment method issuer list should be shown as a list with issuer images or a dropdown list.|
+
+### Bank transfer
+| Configuration | Default | Description |
+| --- | --- | --- |
+| Days To Expire | 28 | It is available only when Payment API is used. Specify how many days before payments for this method becomes expired. Leave empty to use default expiration (28 days) |
