@@ -19,6 +19,10 @@ Custom product "attribute" where you can connect the custom product attribute of
 ![image](https://user-images.githubusercontent.com/20204230/112849165-16b89380-90a9-11eb-8b64-418c88f5cb2b.png)
 ![image](https://user-images.githubusercontent.com/20204230/112849795-afe7aa00-90a9-11eb-8cdc-fae23fcb2bb2.png)
 
+The voucher payment method will be shown on the checkout page either if one of the items from the cart has one of the required attributes (gift, meal, or eco), or if the configuration on the payment method level is set to one of the required attributes.
+
+If the payment method level configuration is NONE, and none of the three required attributes is set to at least one order item in the cart, the voucher payment method will not be shown on the checkout page.
+
 ## Category per payment method
 You can set one of the three categories as a default for all items within the shop (e.g., a meal if the merchant has a food ordering shop). This category is then to be used with every item in every order.
 ![image](https://user-images.githubusercontent.com/20204230/112850558-69467f80-90aa-11eb-9a95-e31be0a35b22.png)
