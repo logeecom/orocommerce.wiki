@@ -1,6 +1,6 @@
 A Voucher mostly used as an employee benefit and can be used to purchase ecological goods and services. Given by employers to employees, eco vouchers benefit from favorable social security and tax treatment, provided that a number of conditions are met.
 
-In order to use vouchers as a payment method, you should have a contract with the owner of the brand(s) you want to accept. For example, with Sodexo Belgium for Lunch Pass. Once you have a contract, you can activate the brand via the Mollie Dashboard. Enter your contract ID and enable the brand(s) of the brand owner(s) you want to provide. From the moment it's activated in Mollie, you can enable it in the Magento configuration.
+In order to use vouchers as a payment method, you should have a contract with the owner of the brand(s) you want to accept. For example, with Sodexo Belgium for Lunch Pass. Once you have a contract, you can activate the brand via the Mollie Dashboard. Enter your contract ID and enable the brand(s) of the brand owner(s) you want to provide. From the moment it's activated in Mollie, you can use it in the OroCommerce configuration.
 
 Please note that the voucher payment method has some deviations from the normal payment methods:
 
@@ -24,6 +24,5 @@ You can set one of the three categories as a default for all items within the sh
 ![image](https://user-images.githubusercontent.com/20204230/112850558-69467f80-90aa-11eb-9a95-e31be0a35b22.png)
 
 ## Category per product
-
 Using the custom product attribute, you can easily diverse the voucher type per product in case the meal, eco, and gift category by default is not sufficient.
 ![image](https://user-images.githubusercontent.com/20204230/112850770-9a26b480-90aa-11eb-8e35-e04114bb23ba.png)
