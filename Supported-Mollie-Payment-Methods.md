@@ -12,6 +12,7 @@ Mollie OroCommerce integration supports the following payment methods:
 * Belfius Pay Button
 * SEPA Direct Debit
 * Klarna Pay later.
+* Klarna Pay now.
 * Klarna Slice it.
 * Gift cards
 * Giropay
